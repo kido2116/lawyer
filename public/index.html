@@ -77,3 +77,14 @@
 </section>
 
 <a class="call" href="tel:+251913459513"><span class="am">📞 ይደውሉ</span><span class="en">📞 Call</span></a> 
+<script>
+  document.querySelectorAll("button[data-target]").forEach(function (button) {
+    const section = document.getElementById(button.dataset.target);
+    section.hidden = true;
+    button.addEventListener("click", function () {
+      section.hidden = !section.hidden;
+    });
+  });
+</script>
+</body>
+</html>
