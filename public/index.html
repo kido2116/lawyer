@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tesfaye Assefa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="languages">
+  <button type="button" onclick="setLang('am', this)">አማርኛ</button>
+  <button type="button" onclick="setLang('en', this)">English</button>
+</div>
+<script>
+  function setLang(lang, button) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll(".languages button").forEach(function (b) {
+      b.classList.remove("active");
+    });
+    button.classList.add("active");
+  }
+</script>
+    <header>
+  <img src="photo.jpg" alt="" width="120" height="120" style="border-radius:50%; object-fit:cover;" onerror="this.remove()">
+  <h1><span class="am">ተስፋዬ አሰፋ</span><span class="en">Tesfaye Assefa</span></h1>
+  <p><span class="am">ጠበቃ እና የሕግ አማካሪ</span><span class="en">Lawyer and Legal Advisor</span></p>
+</header>
+
+<p>
+  <span class="am">ልምድ ያላቸው ጠበቃ እና የሕግ አማካሪ። በሰነዶች ማረጋገጫና ምዝገባ አገልግሎት ለብዙ ዓመታት ያገለገሉ ሲሆን በዐቃቤ ሕግነትም ሠርተዋል።</span>
+  <span class="en">An experienced lawyer and legal advisor. Served for many years at the Document Authentication and Registration Service and has also worked as a public prosecutor.</span>
+</p>
+
+<button data-target="services"><span class="am">አገልግሎቶች</span><span class="en">Services</span></button>
+<section id="services">
+  <ul>
+    <li><span class="am">የሕግ ምክር</span><span class="en">Legal advice</span></li>
+    <li><span class="am">ደንበኞችን በፍርድ ቤት መወከል</span><span class="en">Representing clients in court</span></li>
+    <li><span class="am">የሰዎችን መብት ማስከበር</span><span class="en">Protecting people's rights</span></li>
+    <li><span class="am">የሕግ ሰነዶችን ማዘጋጀት</span><span class="en">Preparing legal documents</span></li>
+    <li><span class="am">አለመግባባቶችን መፍታት</span><span class="en">Solving disputes</span></li>
+    <li><span class="am">ለተከሳሾች ጥብቅና መቆም</span><span class="en">Defending accused people</span></li>
+    <li><span class="am">የሕግ መመሪያ መስጠት</span><span class="en">Legal guidance</span></li>
+  </ul>
+</section>
+
+<button data-target="office"><span class="am">አድራሻ እና የሥራ ሰዓት</span><span class="en">Address and Working Hours</span></button>
+<section id="office">
+  <p><span class="am">አዲስ አበባ፣ ልደታ፣ መኳንንት ሕንፃ፣ 4ኛ ፎቅ</span><span class="en">Mekuanent Building, 4th floor, Lideta, Addis Ababa</span></p>
+  <a href="https://maps.app.goo.gl/RgbNo12vDmZisRYn9"><span class="am">📍 ካርታ</span><span class="en">📍 Open map</span></a>
+  <p><span class="am">ከሰኞ እስከ ቅዳሜ፣ ከጠዋቱ 3:00 እስከ ምሽቱ 12:00</span><span class="en">Monday to Saturday, 9:00 AM to 6:00 PM</span></p>
+</section>
+
+<button data-target="request"><span class="am">ቀጠሮ ይጠይቁ</span><span class="en">Request a Meeting</span></button>
+<section id="request">
+  <form id="form" method="post" action="/request" enctype="multipart/form-data">
+    <label><span class="am">አገልግሎት ይምረጡ</span><span class="en">Choose a service</span></label>
+    <select name="service">
+      <option>Legal advice / የሕግ ምክር</option>
+      <option>Court representation / በፍርድ ቤት መወከል</option>
+      <option>Protecting rights / መብት ማስከበር</option>
+      <option>Legal documents / የሕግ ሰነዶች</option>
+      <option>Solving disputes / አለመግባባት መፍታት</option>
+      <option>Defending accused people / ለተከሳሾች ጥብቅና</option>
+      <option>Legal guidance / የሕግ መመሪያ</option>
+    </select>
+    <label><span class="am">ሙሉ ስም</span><span class="en">Full name</span></label>
+    <input name="name" required>
+    <label><span class="am">ስልክ ቁጥር</span><span class="en">Phone number</span></label>
+    <input name="phone" type="tel" required>
+    <label><span class="am">ስለ ጉዳዩ አጭር ማስታወሻ</span><span class="en">Short note about your problem</span></label>
+    <textarea name="note" rows="4" required></textarea>
+    <label><span class="am">ፋይል (ካለ)</span><span class="en">File (optional)</span></label>
+    <input name="file" type="file">
+    <button><span class="am">ላክ</span><span class="en">Send</span></button>
+  </form>
+</section>
+
+<a class="call" href="tel:+251913459513"><span class="am">📞 ይደውሉ</span><span class="en">📞 Call</span></a> 

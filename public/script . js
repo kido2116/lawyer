@@ -1,0 +1,21 @@
+// find every button that has data-target
+const buttons = document.querySelectorAll("button[data-target]");
+
+buttons.forEach(function (button) {
+  // find the section this button controls
+  const section = document.getElementById(button.dataset.target);
+
+  // hide it when the page opens
+  section.hidden = true;
+
+  // show or hide it on each click
+  button.addEventListener("click", function () {
+    section.hidden = !section.hidden;
+  });
+});
+document.getElementById("form").addEventListener("submit", function (event) {
+  event.preventDefault();
+  document.getElementById("message").textContent =
+    "Not sent yet: the server comes next.";
+});
+document.documentElement.lang = lang;
